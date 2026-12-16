@@ -26,5 +26,42 @@
     cursor: pointer;
 }
 .card button:hover{
-    background-color: dimgray;
+    background-color: rgb(17, 15, 15);
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    background-color: rgb(3, 61, 88);
+    padding: 18px;
+    border: 1px solid black;
+    border-radius: 15px;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.navbar:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    
+    
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: white;
+    color: rgb(3, 61, 88);
+    transform: translateY(-2px);
 }
